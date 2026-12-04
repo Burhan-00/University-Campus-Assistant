@@ -1,0 +1,70 @@
+# Build output folders
+[Dd]ebug/
+[Rr]elease/
+x64/
+x86/
+Win32/
+[Bb]in/
+[Oo]bj/
+build/
+out/
+cmake-build-*/
+
+# Compiled files
+*.exe
+*.dll
+*.lib
+*.exp
+*.obj
+*.o
+*.a
+*.res
+*.pch
+*.gch
+*.pdb
+*.idb
+*.ilk
+*.iobj
+*.ipdb
+
+# Visual Studio
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+*.aps
+*.ncb
+*.opensdf
+*.sdf
+*.VC.db
+*.VC.opendb
+ipch/
+*.tlog
+*.lastbuildstate
+*.recipe
+*.log
+
+# CMake generated files
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+CMakeUserPresets.json
+
+# VS Code
+.vscode/
+
+# Code::Blocks / Dev-C++
+*.layout
+*.depend
+Makefile.win
+
+# Windows and temporary files
+Thumbs.db
+Desktop.ini
+*.tmp
+*.bak
+*~
+
+# Secrets
+.env
